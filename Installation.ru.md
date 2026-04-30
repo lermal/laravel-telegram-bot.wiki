@@ -38,5 +38,5 @@ $telegram = app(\Lermal\LaravelTelegram\TelegramClient::class);
 
 ## Следующий шаг
 
-- Перейди к [Configuration](./Configuration.ru)
+- Перейди к [конфигурации](./Configuration.ru)
 - Затем открой [Telegram Client](./TelegramClient.ru)
