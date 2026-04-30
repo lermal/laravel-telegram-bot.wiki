@@ -16,7 +16,6 @@ It provides a convenient client, webhook handling, polling command, and framewor
 - [Console Polling](./ConsolePolling)
 - [Testing](./Testing)
 - [FAQ](./FAQ)
-- [Changelog](../CHANGELOG.md)
 
 ## Who is it for?
 
@@ -35,3 +34,4 @@ It provides a convenient client, webhook handling, polling command, and framewor
 ```php
 $telegram = app(\Lermal\LaravelTelegram\TelegramClient::class);
 $telegram->sendMessage(chatId: 123456789, text: 'Hello from Laravel!');
+```

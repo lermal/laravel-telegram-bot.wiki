@@ -16,7 +16,6 @@
 - [Консольный polling](./ConsolePolling.ru)
 - [Тестирование](./Testing.ru)
 - [FAQ](./FAQ.ru)
-- [Changelog](../CHANGELOG.md)
 
 ## Для кого пакет
 
@@ -35,3 +34,4 @@
 ```php
 $telegram = app(\Lermal\LaravelTelegram\TelegramClient::class);
 $telegram->sendMessage(chatId: 123456789, text: 'Привет из Laravel!');
+```
