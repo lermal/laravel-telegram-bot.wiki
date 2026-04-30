@@ -36,6 +36,7 @@ $telegram->sendMessage([
 ### `call(string $method, array $payload = [])`
 
 Description: universal method for any Telegram Bot API endpoint.
+Returns: `array` with Telegram `result` data.
 
 ```php
 $telegram->call('sendChatAction', [
@@ -47,6 +48,7 @@ $telegram->call('sendChatAction', [
 ### `sendMessage(array $payload)`
 
 Description: sends a text message to chat.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendMessage([
@@ -58,6 +60,7 @@ $telegram->sendMessage([
 ### `editMessageText(array $payload)`
 
 Description: edits text of an existing message.
+Returns: `array` with edited message data (`Message`) or edit status.
 
 ```php
 $telegram->editMessageText([
@@ -70,6 +73,7 @@ $telegram->editMessageText([
 ### `editMessageCaption(array $payload)`
 
 Description: edits caption for media message.
+Returns: `array` with edited message data (`Message`) or edit status.
 
 ```php
 $telegram->editMessageCaption([
@@ -82,6 +86,7 @@ $telegram->editMessageCaption([
 ### `deleteMessage(array $payload)`
 
 Description: deletes a message from chat.
+Returns: `array` with operation status from Telegram.
 
 ```php
 $telegram->deleteMessage([
@@ -93,6 +98,7 @@ $telegram->deleteMessage([
 ### `sendPhoto(array $payload)`
 
 Description: sends a photo by URL or file id.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendPhoto([
@@ -105,6 +111,7 @@ $telegram->sendPhoto([
 ### `sendDocument(array $payload)`
 
 Description: sends a document by URL or file id.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendDocument([
@@ -116,6 +123,7 @@ $telegram->sendDocument([
 ### `sendVideo(array $payload)`
 
 Description: sends a video.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendVideo([
@@ -128,6 +136,7 @@ $telegram->sendVideo([
 ### `sendAudio(array $payload)`
 
 Description: sends an audio file.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendAudio([
@@ -139,6 +148,7 @@ $telegram->sendAudio([
 ### `sendVoice(array $payload)`
 
 Description: sends a voice message.
+Returns: `array` with sent message data.
 
 ```php
 $telegram->sendVoice([
@@ -150,6 +160,7 @@ $telegram->sendVoice([
 ### `answerCallbackQuery(array $payload)`
 
 Description: answers callback query from inline button click.
+Returns: `array` with callback answer status.
 
 ```php
 $telegram->answerCallbackQuery([
@@ -162,6 +173,7 @@ $telegram->answerCallbackQuery([
 ### `setMyCommands(array $commands)`
 
 Description: sets bot command list shown in Telegram UI.
+Returns: `array` with operation status.
 
 ```php
 $telegram->setMyCommands([
@@ -173,6 +185,7 @@ $telegram->setMyCommands([
 ### `setWebhook(string $url, ?string $secret = null)`
 
 Description: sets webhook URL and optional secret token.
+Returns: `array` with operation status.
 
 ```php
 $telegram->setWebhook(
@@ -184,6 +197,7 @@ $telegram->setWebhook(
 ### `getWebhookInfo()`
 
 Description: returns current webhook status/details.
+Returns: `array` with webhook metadata.
 
 ```php
 $info = $telegram->getWebhookInfo();
@@ -192,6 +206,7 @@ $info = $telegram->getWebhookInfo();
 ### `deleteWebhook(bool $dropPendingUpdates = false)`
 
 Description: deletes webhook and can drop pending updates.
+Returns: `array` with operation status.
 
 ```php
 $telegram->deleteWebhook(true);
@@ -200,6 +215,7 @@ $telegram->deleteWebhook(true);
 ### `getUpdates(?int $offset = null, ?int $limit = null, ?int $timeout = null)`
 
 Description: receives updates in polling mode.
+Returns: `array<int, array<string, mixed>>` list of updates.
 
 ```php
 $updates = $telegram->getUpdates(

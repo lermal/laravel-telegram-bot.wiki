@@ -36,6 +36,7 @@ $telegram->sendMessage([
 ### `call(string $method, array $payload = [])`
 
 Описание: универсальный метод для любого endpoint Telegram Bot API.
+Возвращает: `array` с данными `result` от Telegram.
 
 ```php
 $telegram->call('sendChatAction', [
@@ -47,6 +48,7 @@ $telegram->call('sendChatAction', [
 ### `sendMessage(array $payload)`
 
 Описание: отправляет текстовое сообщение в чат.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendMessage([
@@ -58,6 +60,7 @@ $telegram->sendMessage([
 ### `editMessageText(array $payload)`
 
 Описание: редактирует текст существующего сообщения.
+Возвращает: `array` с данными отредактированного сообщения (`Message`) или статус редактирования.
 
 ```php
 $telegram->editMessageText([
@@ -70,6 +73,7 @@ $telegram->editMessageText([
 ### `editMessageCaption(array $payload)`
 
 Описание: редактирует подпись к медиа-сообщению.
+Возвращает: `array` с данными отредактированного сообщения (`Message`) или статус редактирования.
 
 ```php
 $telegram->editMessageCaption([
@@ -82,6 +86,7 @@ $telegram->editMessageCaption([
 ### `deleteMessage(array $payload)`
 
 Описание: удаляет сообщение из чата.
+Возвращает: `array` со статусом операции от Telegram.
 
 ```php
 $telegram->deleteMessage([
@@ -93,6 +98,7 @@ $telegram->deleteMessage([
 ### `sendPhoto(array $payload)`
 
 Описание: отправляет фото по URL или file id.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendPhoto([
@@ -105,6 +111,7 @@ $telegram->sendPhoto([
 ### `sendDocument(array $payload)`
 
 Описание: отправляет документ по URL или file id.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendDocument([
@@ -116,6 +123,7 @@ $telegram->sendDocument([
 ### `sendVideo(array $payload)`
 
 Описание: отправляет видео.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendVideo([
@@ -128,6 +136,7 @@ $telegram->sendVideo([
 ### `sendAudio(array $payload)`
 
 Описание: отправляет аудиофайл.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendAudio([
@@ -139,6 +148,7 @@ $telegram->sendAudio([
 ### `sendVoice(array $payload)`
 
 Описание: отправляет голосовое сообщение.
+Возвращает: `array` с данными отправленного сообщения.
 
 ```php
 $telegram->sendVoice([
@@ -150,6 +160,7 @@ $telegram->sendVoice([
 ### `answerCallbackQuery(array $payload)`
 
 Описание: отвечает на callback query после нажатия inline-кнопки.
+Возвращает: `array` со статусом ответа на callback query.
 
 ```php
 $telegram->answerCallbackQuery([
@@ -162,6 +173,7 @@ $telegram->answerCallbackQuery([
 ### `setMyCommands(array $commands)`
 
 Описание: задает список команд бота в интерфейсе Telegram.
+Возвращает: `array` со статусом операции.
 
 ```php
 $telegram->setMyCommands([
@@ -173,6 +185,7 @@ $telegram->setMyCommands([
 ### `setWebhook(string $url, ?string $secret = null)`
 
 Описание: устанавливает webhook URL и опциональный secret token.
+Возвращает: `array` со статусом операции.
 
 ```php
 $telegram->setWebhook(
@@ -184,6 +197,7 @@ $telegram->setWebhook(
 ### `getWebhookInfo()`
 
 Описание: возвращает текущий статус и параметры webhook.
+Возвращает: `array` с метаданными webhook.
 
 ```php
 $info = $telegram->getWebhookInfo();
@@ -192,6 +206,7 @@ $info = $telegram->getWebhookInfo();
 ### `deleteWebhook(bool $dropPendingUpdates = false)`
 
 Описание: удаляет webhook и может сбросить отложенные update.
+Возвращает: `array` со статусом операции.
 
 ```php
 $telegram->deleteWebhook(true);
@@ -200,6 +215,7 @@ $telegram->deleteWebhook(true);
 ### `getUpdates(?int $offset = null, ?int $limit = null, ?int $timeout = null)`
 
 Описание: получает update в режиме polling.
+Возвращает: `array<int, array<string, mixed>>` со списком update.
 
 ```php
 $updates = $telegram->getUpdates(
