@@ -100,8 +100,6 @@
 
 </details>
 
-- [Changelog](../CHANGELOG.md)
-
 ---
 
 ## Русский
@@ -205,5 +203,3 @@
 - [Следующий шаг](./FAQ.ru#следующий-шаг)
 
 </details>
-
-- [Changelog](../CHANGELOG.md)
