@@ -4,14 +4,14 @@
 
 ## Requirements
 
-- PHP 8.4 or higher
+- PHP 8.3 or higher
 - Laravel 13 or higher
 - A Telegram bot token (from [@BotFather](https://t.me/BotFather))
 
 ## 1) Install via Composer
 
 ```bash
-composer require lermal/laravel-telegram
+composer require lermal/laravel-telegram-bot
 ```
 
 ## 2) Run installer
